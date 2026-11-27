@@ -5,7 +5,7 @@ package.domain = org.ruview.light
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
-requirements = python3,kivy,plyer
+requirements = python3==3.10.11,kivy,plyer,charset-normalizer==3.3.2
 orientation = portrait
 android.api = 33
 android.minapi = 24
